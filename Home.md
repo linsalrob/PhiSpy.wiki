@@ -12,6 +12,6 @@ Red | This is an integrase or recombinase that likely marks a prophage insertion
 Blue | This is another phage protein other than integrase
 Pink | This is a mobile genetic element
 Light Grey | This is a protein with unknown (hypothetical) function
-
+Light Blue | This protein has a hit to your hmm database (note we only colour proteins that are not already red/blue/pink)
 
 
